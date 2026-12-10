@@ -1,6 +1,6 @@
 # Privacy Policy for ScrollPace
 
-**Effective date: August 21, 2026**
+**Effective date: December 10, 2026**
 
 ScrollPace is an Android digital wellbeing application published by Eldroid Apps, an independent developer.
 
@@ -15,7 +15,7 @@ Email: eldroid.apps@gmail.com
 
 ScrollPace helps users manage time spent in selected applications. When a chosen daily limit is reached, ScrollPace can offer a walking challenge that unlocks additional usage time.
 
-Free users can protect one application. Premium subscribers can protect unlimited applications through an optional Google Play subscription.
+Free users can protect one application. Premium subscribers can protect unlimited applications and view weekly insights through an optional Google Play subscription.
 
 Most wellbeing and usage information is processed and stored locally on the user’s device.
 
@@ -29,12 +29,15 @@ ScrollPace processes and stores the following information locally on the user’
 
 - Package names and display names of applications selected for protection
 - Selected daily usage limits
+- The daily limit that applied on each past day
 - Days on which protection is active for each protected application
 - Time spent using protected applications
 - Daily and recent usage history
 - Walking challenge progress and completion
 - Earned bonus time
 - Challenge-related events and timestamps
+- Daily Focus Score and streak information calculated from the above
+- Appearance preference (system, light, or dark)
 - Onboarding completion state
 - Technical state indicating whether the Accessibility Service is connected
 - Local Premium entitlement status (whether Premium appears active), used to unlock features after restart or brief offline use
@@ -130,13 +133,13 @@ Step information is used to:
 
 ScrollPace does not use GPS and does not collect precise or approximate location data.
 
-Walking challenge information is processed locally and is not intentionally sent to Firebase Analytics or Firebase Crashlytics.
+Step counts are processed locally and are not sent to Firebase Analytics or Firebase Crashlytics. Firebase Analytics may receive high-level challenge events, such as a challenge being shown, started, completed, or abandoned, together with the challenge's step target from the fixed in-app ladder (for example 40 or 100 steps), the bonus number for that day, and the minutes earned. These events do not include the number of steps actually walked, the identity of the protected application, or its usage duration.
 
 The user may deny or revoke physical activity permission through Android settings. Walking challenges may not function without this permission.
 
 ## 6. Purchases and Google Play subscriptions
 
-ScrollPace offers an optional auto-renewing Premium subscription through Google Play Billing. Premium currently unlocks unlimited protected applications. Features marked as coming later in the app are not part of the current paid entitlement.
+ScrollPace offers an optional auto-renewing Premium subscription through Google Play Billing. Premium currently unlocks unlimited protected applications and weekly insights. Weekly insights are calculated on the device from locally stored usage information and are not uploaded. Features marked as coming later in the app are not part of the current paid entitlement.
 
 Google Play processes payment information. ScrollPace does not collect credit card numbers, bank account details, or other payment credentials.
 
@@ -160,6 +163,8 @@ Information processed through Firebase Analytics may include:
 - Whether the application build is a debug or release build
 - Application interactions and session information
 - High-level subscription funnel events such as paywall view, purchase started, purchase success, purchase cancelled, purchase error, restore started, restore success, restore not found, and manage subscription opened
+- High-level setup events: onboarding completed, Accessibility enabled or declined, and first protected application added (without identifying which application)
+- High-level walking challenge events: challenge shown, started, completed, abandoned, “Not now” selected, and time earned, with the step target, bonus number, and minutes earned described in Section 5
 - Application version
 - Device and operating system information
 - Firebase installation identifiers
@@ -170,7 +175,7 @@ ScrollPace does not intentionally include the following in Analytics events:
 
 - Identity of protected applications
 - Protected-application usage duration
-- Walking step counts
+- Number of steps actually walked
 - Purchase tokens, order IDs, or other billing identifiers
 - Messages
 - Passwords
