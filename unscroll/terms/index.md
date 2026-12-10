@@ -1,6 +1,6 @@
 # Terms of Service for ScrollPace
 
-**Effective date: November 22, 2026**
+**Effective date: December 10, 2026**
 
 These Terms of Service (“Terms”) govern your use of the ScrollPace Android application (“ScrollPace”, “the app”).
 
@@ -33,11 +33,11 @@ ScrollPace is not directed to children under 13. Purchases are subject to Google
 | Plan | What you get |
 |------|--------------|
 | Free | One protected application, the walking challenge, and usage information |
-| Premium | Unlimited protected applications |
+| Premium | Unlimited protected applications and weekly insights |
 
 Monthly and annual plans unlock the same Premium entitlement.
 
-Features labeled “coming later” in the app, such as weekly insights and additional challenge types, are not part of the current paid entitlement.
+Features labeled “coming later” in the app, such as additional challenge types, are not part of the current paid entitlement.
 
 ## 4. Subscriptions and price
 
