@@ -1,6 +1,6 @@
 # Privacy Policy for ScrollPace
 
-**Effective date: December 10, 2026**
+**Effective date: December 22, 2026**
 
 ScrollPace is an Android digital wellbeing application published by Eldroid Apps, an independent developer.
 
@@ -131,7 +131,7 @@ Step information is used to:
 - Determine when a challenge is completed
 - Award additional protected-app usage time
 
-ScrollPace does not use GPS and does not collect precise or approximate location data.
+ScrollPace does not use GPS and does not collect precise location. Firebase Analytics may derive approximate location from network information, such as a masked IP address.
 
 Step counts are processed locally and are not sent to Firebase Analytics or Firebase Crashlytics. Firebase Analytics may receive high-level challenge events, such as a challenge being shown, started, completed, or abandoned, together with the challenge's step target from the fixed in-app ladder (for example 40 or 100 steps), the bonus number for that day, and the minutes earned. These events do not include the number of steps actually walked, the identity of the protected application, or its usage duration.
 
@@ -170,6 +170,7 @@ Information processed through Firebase Analytics may include:
 - Firebase installation identifiers
 - General technical information automatically processed by Firebase
 - Approximate geographic information derived by Google from network information, where applicable
+- Firebase Analytics may also process purchase history signals related to Premium, such as product and subscription events. ScrollPace does not receive card or bank details.
 
 ScrollPace does not intentionally include the following in Analytics events:
 
