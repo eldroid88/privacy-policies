@@ -48,7 +48,7 @@ The app requests:
 
 Those requests are needed to show the catalog and play sound. As with any HTTPS request, the host that serves the file may process technical information such as IP address, request time, requested URL, and user agent.
 
-SoundPace does not use this network access to create a user account or to collect a advertising profile.
+SoundPace does not use this network access to create a user account or to collect an advertising profile.
 
 ## 4. Notifications and background playback
 
